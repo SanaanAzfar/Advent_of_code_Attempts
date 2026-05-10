@@ -1,0 +1,11 @@
+problem:
+1 function:
+  Rotates
+  fix min max
+  counts
+
+  solution:
+  3 different function:
+  1) Rotator 
+  2)Min_Maxer 
+  3) Counter
